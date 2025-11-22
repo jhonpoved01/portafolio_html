@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos/styles.css">
+    <title>Portafolio</title>
+    <meta name="description" content="Portafolio personal — proyectos, habilidades y contacto.">
+    <meta name="keywords" content="portafolio, desarrollador, frontend, proyectos, contacto">
+    <meta name="author" content="JHON POVEDA">
+    <meta name="theme-color" content="#0078d4">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Portafolio — JHON POVEDA">
+    <meta property="og:description" content="Portafolio personal — proyectos, habilidades y contacto.">
+    <meta property="og:type" content="website">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+
+    
+</head>
+<body>
+    <a class="sr-only" href="#main">Contenido</a>
+    <header role="banner">
+        <div class="container">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:1rem">
+                <div>
+                    <!--<a href="/" aria-label="Inicio - Portafolio"> -->
+                        <h1>Mi Portafolio</h1>
+                </div>
+                <nav role="navigation" aria-label="Navegación principal">
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#proyecto">Proyectos</a></li>
+                        <li><a href="#habilidades">Habilidades</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" class="contenedor" role="main">
+        <section id="inicio" class="hero" aria-labelledby="inicio-title">
+            <h1 id="inicio-title">Hola soy JHON POVEDA, desarrollador web</h1>
+            
+            <p>Soy un desarrollador apasionado por crear soluciones prácticas y elegantes, con una mentalidad curiosa y ganas constantes de aprender. <br>Le encanta programar, explorar nuevas tecnologías y mejorar con cada proyecto. Su creatividad, inspirada en el anime y los videojuegos, se refleja en la forma en que resuelve problemas y construye código limpio y funcional.</p>
+            <p><a href="contacto.html">Contáctame</a></p>
+        </section>
+
+        <section id="proyecto" class="projects" aria-labelledby="proyecto-title">
+            <h2 id="proyecto-title">Proyectos destacados</h2>
+            <article aria-labelledby="proj-1-title">
+                <h3 id="proj-1-title">Comida Rapida</h3>
+                <img src="imagenes/donRico.png" alt="" id="imDonRico">
+                <p>Página de comida rápida llamada <a href="https://jhonpoved01.github.io/ProyectoHTMLyCSS.github.io/">DonRico</a>, con un diseño claro y atractivo donde los usuarios pueden explorar recetas e imágenes de platos de forma sencilla. Destaca por su organización simple y una experiencia visual agradable.</p>
+              
+            </article>
+            <article aria-labelledby="proj-2-title">
+                <h3 id="proj-2-title">Ropa</h3>
+                <img src="imagenes/ROPA.png" alt="" id="imRopa">
+                <p>Página de <a href="https://jhonpoved01.github.io/filtroHTMLyCSS.git.io/">ropa</a>, con un diseño moderno y organizado que muestra prendas, estilos y categorías de manera clara. Utiliza una estructura visual limpia para destacar los productos y ofrecer una experiencia sencilla y atractiva para el usuario.</p>
+               
+            </article>
+            <article aria-labelledby="proj-2-title">
+                <h3 id="proj-2-title">Responsivo</h3>
+                <img src="imagenes/comicAnime.png" alt="" id="imcomic">
+                <p>Página de cómic y anime llamada <a href="https://jhonpoved01.github.io/TallerResponsiveCSS.git.io/">ComicAnime</a> creada solo con HTML y CSS, con un diseño visual llamativo que destaca ilustraciones, secciones temáticas y estilos inspirados en el anime. Además, la estructura es totalmente responsive, adaptándose de forma fluida a diferentes pantallas para ofrecer una experiencia cómoda tanto en móvil como en computador.</p>
+            
+            </article>
+        </section>
+
+        <section id="habilidades" aria-labelledby="habilidades-title">
+            <h2 id="habilidades-title">Habilidades</h2>
+            <ul>
+                <li>HTML semántico y accesibilidad</li>
+                <li>CSS, diseño responsivo</li>
+                <li>JavaScript, frameworks modernos</li>
+                <li>Control de versiones (Git)</li>
+            </ul>
+            <div>
+                <video controls src="videos/vidoe1.mp4" id="vidyoutu"></video>
+            </div>
+            
+        </section>
+
+        <section id="productos" aria-labelledby="productos-title">
+            <h2 id="productos-title">Productos</h2>
+            <div class="shop">
+                <div>
+                    <form id="order-form" action="mailto:tu-email@example.com" method="post" enctype="text/plain">
+                        
+                        <table aria-describedby="productos-desc">
+                            <caption class="sr-only">Lista de productos disponibles para pedido</caption>
+                            <thead>
+                                <tr>
+                                    <th scope="col">Producto</th>
+                                    <th scope="col">Descripción</th>
+                                    <th scope="col">Precio</th>
+                                    <th scope="col">Cantidad</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Pagina de comida</td>
+                                    <td>Hecha con HTML y CSS, a su vez siendo responsive</td>
+                                    <td>$2.000.000</td>
+                                    <td><input type="number" name="cantidad_cuaderno" min="0" value="0" aria-label="Cantidad Cuaderno A5"></td>
+                                </tr>
+                                <tr>
+                                    <td>Pagina de ropa</td>
+                                    <td>Hecha con HTML y CSS, a su vez siendo responsive lista para la venta de ropa</td>
+                                    <td>$4.000.000</td>
+                                    <td><input type="number" name="cantidad_lapiz" min="0" value="0" aria-label="Cantidad Lápiz profesional"></td>
+                                </tr>
+                                <tr>
+                                    <td>Pagina de comic</td>
+                                    <td>Hecha con HTML y CSS, a su vez siendo responsive lista para dar informacion sobre comics y animes</td>
+                                    <td>$2.500.000</td>
+                                    <td><input type="number" name="cantidad_comic" min="0" value="0" aria-label="Cantidad Pagina de comic"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                     </form>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <p>&copy; <span id="year">2025</span> — JHON POVEDA. Todos los derechos reservados.</p>
+            <nav aria-label="Enlaces secundarios">
+                <ul>
+                    <li><a href="#">Política de privacidad</a></li>
+                    <li><a href="#">Créditos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+    
+</body>
+</html>
